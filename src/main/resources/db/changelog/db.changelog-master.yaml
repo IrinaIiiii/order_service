@@ -1,0 +1,9 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/changeset/v1_customer.sql
+  - include:
+      file: db/changelog/changeset/v2_order.sql
+  - include:
+      file: db/changelog/changeset/v3_orderItem.sql
+  - include:
+      file: db/changelog/changeset/v4_payment.sql
